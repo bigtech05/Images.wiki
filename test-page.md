@@ -1,0 +1,1 @@
+[Anthony Stephen Fauci](https://en.wikipedia.org/wiki/Anthony_Fauci) (born December 24, 1940) is an American physician-scientist and immunologist who serves as the director of the U.S. National Institute of Allergy and Infectious Diseases (NIAID) and the chief medical advisor to the president.
